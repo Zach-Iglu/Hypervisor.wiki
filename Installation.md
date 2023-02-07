@@ -13,4 +13,4 @@ Follow the prompts to install. (Hypervisor does not need elevated privileges to 
          
 Hypervisor is now a recognized program by Windows and can be run through the task bar or desktop icon.
 
-### $${\color{red}NOTE**\space Occasionally\space Hypervisor\space will\space not\space start\space correctly\space when\space ‘Launched’\space from\space the\space installer.\space If\space the\space launch\space hangs\space for\space more\space than\space a\space minute,\space close\space out\space the\space software\space and\space open\space it\space through\space the\space taskbar.Red}$$
+$${\color{red}NOTE**\space Occasionally\space Hypervisor\space will\space not\space start\space correctly\space when\space ‘Launched’\space from\space the\space installer.\space If\space the\space launch\space hangs\space for\space more\space than\space a\space minute,\space close\space out\space the\space software\space and\space open\space it\space through\space the\space taskbar.Red}$$
