@@ -1,6 +1,9 @@
 # Installing Hypervisor
-### Compiled Installer: [Link](https://github.com/Zach-Iglu/Hypervisor/releases)
-### Source Code: [Link](https://gs490v-gitlab.ndc.nasa.gov/zholsing/hypervisor)
+Compiled Installer: [Link](https://github.com/Zach-Iglu/Hypervisor/releases)<br>
+Source Code: [Link](https://gs490v-gitlab.ndc.nasa.gov/zholsing/hypervisor)
+
+***
+
 Hypervisor releases are publicly hosted on [GitHub](https://github.com/Zach-Iglu/Hypervisor/releases). Find the latest release and download the installer. All subsequent updates will be done through the update mechanism contained in the software.
 
 Once the installer has downloaded, running it will prompt the user with the installation process.<br>
