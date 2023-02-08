@@ -1,0 +1,46 @@
+```
+NOTE "Setting the downlink rate to 144k"
+
+CMD MD12015
+CMD MD00120
+
+DELAY 10
+
+NOTE "Setting Packet Cluster to 4 & Enable CFV"
+CMD TC37635
+CMD DH10000
+CMD TC37633
+CMD DH10000
+
+NOTE "Enabling HW and SW CCL's to ensure path for commanding"
+CMD HW03000
+CMD HW03010
+
+ 
+DELAY 5
+
+
+
+NOTE "Rebooting GSP's"
+
+NOTE "TURNING OFF"
+NOTE "GSP1"
+CMD HW03560
+CMD HW03575
+NOTE "GSP2"
+CMD HW04000
+CMD HW04015
+
+DELAY 10
+
+NOTE "TURNING ON"
+
+NOTE "GSP1"
+CMD HW03570
+NOTE "GSP2"
+CMD HW04010
+NOTE "Rebooting MP1"
+CMD HW01110
+NOTE "Rebooting MP2"
+CMD HW11110
+```
